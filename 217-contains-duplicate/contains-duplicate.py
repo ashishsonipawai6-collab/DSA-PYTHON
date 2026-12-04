@@ -1,12 +1,8 @@
 class Solution(object):
     def containsDuplicate(self, nums):
-       
-        n = len(nums)
-        s = set(nums)
-
-        if len(s) < n:
-            return True
-        else:
-            return False
-
-        
+        hashset = set()
+        for num in nums:
+            if num in hashset:
+                return True
+            hashset.add(num)
+        return False
