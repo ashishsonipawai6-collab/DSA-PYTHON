@@ -1,9 +1,5 @@
 class Solution(object):
     def maxSubArray(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
         n = len(nums)
         total = 0
         maxi = float("-inf")
